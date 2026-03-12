@@ -1,0 +1,47 @@
+dados = {
+    "Programa": [
+        "Revisão 3h","Revisão 3h",
+        "Revisão 3h","Revisão 3h",
+        "Revisão 3h","Revisão 3h",
+        "Programa 1 dia","Programa 1 dia",
+        "Programa 1 dia","Programa 1 dia",
+        "Programa 1 dia","Programa 1 dia",
+        "Curso 10 semanas","Curso 10 semanas",
+        "Curso 10 semanas","Curso 10 semanas",
+        "Curso 10 semanas","Curso 10 semanas"
+    ],
+    
+    "Faculdade": [
+        "Negócios","Negócios",
+        "Engenharia","Engenharia",
+        "Artes e Ciências","Artes e Ciências",
+        "Negócios","Negócios",
+        "Engenharia","Engenharia",
+        "Artes e Ciências","Artes e Ciências",
+        "Negócios","Negócios",
+        "Engenharia","Engenharia",
+        "Artes e Ciências","Artes e Ciências"
+    ],
+    
+    "GMAT": [
+        500,580,
+        540,460,
+        480,400,
+        460,540,
+        560,620,
+        420,480,
+        560,600,
+        600,580,
+        480,410
+    ]
+}
+
+import pandas as pd
+from IPython.display import display
+
+df = pd.DataFrame(dados)
+display(df)
+
+mediaglobal = mean(df["GMAT"])
+
+print(mediaglobal)

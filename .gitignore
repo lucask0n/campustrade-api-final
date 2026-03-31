@@ -1,0 +1,18 @@
+# Ambiente virtual
+venv/
+
+# Banco de dados local
+local.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
